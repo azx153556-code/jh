@@ -1,0 +1,121 @@
+.ls{--wine:#992949;--rose:#f9e5e6;--line:#e7d8d4;color-scheme:light;color:#412e34;min-height:100svh;letter-spacing:-.025em;background:#fcf6f0;font-family:system-ui,sans-serif;isolation:isolate;position:relative}
+.ls button{color:inherit;border:1px solid var(--line);background:white;border-radius:14px;font-weight:600;letter-spacing:-.03em}
+.ls button:hover:enabled{background:#fceeee;border-color:#dc9eaa}
+.ls button[aria-pressed=true]{background:var(--rose);box-shadow:inset 0 0 0 2px var(--wine);color:var(--wine)}
+.ls .lsred{background:linear-gradient(110deg,#b23651,#962040);color:white;border-color:transparent;box-shadow:0 6px 17px #86244025;min-height:54px}
+.ls .lsred:hover:enabled{background:#c4415f;border-color:#ffd5db}
+.lsbar,.lsbrand,.lshead,.lsme,.lsdock,.lsform,.lscode,.lstabs{display:flex;align-items:center;gap:8px}
+.lsbar{padding:12px clamp(16px,4vw,64px);z-index:2;position:relative}
+.lsbrand{font:600 19px Georgia,serif;letter-spacing:.045em;margin-right:auto;color:var(--wine)}
+.lsbrand svg{height:19px;width:19px}
+.lsbar button,.lshead button{min-height:42px;width:42px;padding:7px;border-radius:50%;background:#ffffffa8}
+.lsstatus{color:#436958;font-size:13px}
+.lsland{background:#302337 url(/love/cover.webp) 62% 42%/cover no-repeat;color:white;display:flex;flex-direction:column}
+.lsland:before,.lsflakes{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1}
+.lsland:before{background:linear-gradient(90deg,#130e2abb,transparent 73%),linear-gradient(0deg,#230d1fa6,transparent 53%,#240c2326)}
+.lsflakes{background:radial-gradient(1.6px 1.6px at 13px 16px,#fff,transparent) 0 0/111px 135px,radial-gradient(2px 2px at 112px 83px,#fff9,transparent) 0 0/193px 182px,radial-gradient(3px 3px at 47px 121px,#fff9,transparent) 0 0/272px 215px;animation:lsfall 19s infinite linear}
+@keyframes lsfall{to{background-position:111px 405px,193px 728px,0 645px}}
+@media(prefers-reduced-motion:reduce){.lsflakes{animation:none}}
+.lsland .lsbrand{color:white;font:800 20px system-ui;letter-spacing:.16em}
+.lsland .lsbrand svg{color:#ffb8c3}
+.lsland .lsbar button,.lsactions button:not(.lsred),.lstabs{color:white;background:#32223269;border:1px solid #fff6;backdrop-filter:blur(14px)}
+.lsland .lsbar button:enabled:hover,.lsactions button:not(.lsred):enabled:hover,.lstabs button:hover:enabled{background:#ffffff30}
+.lslanding{padding:15px 7.6vw 26px;display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:32px}
+.lstabs{padding:5px;border-radius:30px;gap:2px;max-width:100%}
+.lstabs button{color:white;border:0;background:none;border-radius:24px;min-height:36px;padding:7px 17px;font-size:14px;white-space:nowrap;width:auto}
+.lstabs button[aria-pressed=true]{box-shadow:none;background:#fff5ed;color:#8e2142}
+.lshero{margin:auto 0;text-shadow:0 2px 18px #170b23a1}
+.lslabel,.lsbanner small{font-size:12px;font-weight:650;letter-spacing:.18em;color:#ffdfc0}
+.ls h1{font:normal clamp(56px,7vw,122px)/1 Georgia,'Times New Roman',serif;letter-spacing:-.057em;margin:15px 0 5px;color:#fff9eb}
+.ls h1 em{font-weight:400;color:#ffd5d5}
+.lssub{font:clamp(21px,2vw,34px)/1.5 Story,serif;letter-spacing:.21em}
+.lshero p{font-size:clamp(16px,1.2vw,20px);line-height:1.8;margin:25px 0 32px}
+.lsactions{display:grid;gap:11px;width:min(360px,100%)}
+.lsactions .lsred{background:linear-gradient(110deg,#cd4861,#ae224a);border:1px solid #ffd8cc66}
+.lsactions button.lsplain{border:0;min-height:36px;padding:4px;background:none;font-size:14px;backdrop-filter:none}
+.lsfoot{font-size:13px;color:#f8eae6;letter-spacing:.06em}
+.lsroom{background:radial-gradient(ellipse at 5% 0%,#f4dfe0,transparent 56%),#faf4ed;padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+.lsroom .lsbar,.lscontent,.lsdock{width:min(100%,720px);margin:auto}
+.lsroom .lsbar{padding:12px 16px}
+.lscontent{border-radius:25px;background:#fffefa;overflow:hidden;box-shadow:0 10px 50px #5d2a4012}
+.lsbanner{min-height:clamp(175px,26svh,290px);background-size:cover;background-position:50% 55%;display:flex;flex-direction:column;justify-content:flex-end;position:relative;isolation:isolate;padding:24px;color:white}
+.lsbanner:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 20%,#230f1edb);z-index:-1}
+.lsbanner div{position:absolute;bottom:0;height:4px;left:0;background:#f9aabc}
+.lsbanner h2{font:400 clamp(25px,4vw,33px)/1.45 Story,serif;margin:5px 0 0}
+.lsbanner small{letter-spacing:.09em}
+.lspaper{padding:22px 26px 28px;display:grid;gap:17px}
+.ls small{display:block;font-size:13px}
+.lspaper>small,.lsdialog small{color:#805e63}
+.lspaper p,.lsdialog p{line-height:1.8}
+.lscode{justify-content:space-between}
+.lscode strong{display:block;font:600 clamp(20px,5.5vw,30px) Georgia,serif;letter-spacing:.1em;color:var(--wine)}
+.lscode button{width:auto;font-size:14px;padding:10px 12px;min-height:44px}
+.lsgrid{display:grid;gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.lsgrid button{display:flex;flex-direction:column;gap:1px;overflow:hidden;padding:4px 4px 7px;font-size:15px}
+.lsgrid .lsface{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;margin-bottom:3px}
+.lsgrid span{font-size:12px;font-weight:500}
+.lsgrid .lsalone{gap:10px;color:var(--wine);font-size:13px}
+.lsgrid button[aria-pressed=true]:disabled{opacity:1}
+.lsme{font-size:14px;gap:7px}
+.lsme .lsface{border-radius:50%;width:36px;height:36px}
+.lsme svg{width:14px;color:#bf4660}
+.lsme span{margin-left:auto;color:var(--wine);font-size:13px}
+.lsquote,.lsrecord,.lschat div,.lserr{padding:14px 16px;background:#fff0ee;border-radius:12px;color:#803444;white-space:pre-line;line-height:1.75;font-size:15px}
+.lsrecord{background:#f6f1e9;color:#4e3939}
+.lsrecord small{margin-bottom:5px;color:#8e5a43;font-weight:650}
+.lsbody{font-size:18px;line-height:1.95;white-space:pre-line}
+.ls .lsask{justify-content:space-between;color:#985365;text-align:left;font-weight:500;font-size:15px;background:#fff9fa}
+.lsoptions{display:grid;gap:9px}
+.lsoptions button{justify-content:flex-start;text-align:left;line-height:1.55}
+.lsoptions span{color:var(--wine);width:20px;text-align:center}
+.ls input,.ls textarea{display:block;width:100%;border:1px solid #e5d4d1;border-radius:13px;padding:12px;color:#472934;background:white;accent-color:var(--wine);font:16px/1.5 system-ui}
+.ls textarea{min-height:95px}
+.lsdock{background:#fffdf9f5;backdrop-filter:blur(15px);position:fixed;bottom:0;left:50%;transform:translateX(-50%);padding:8px 8px calc(8px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:20px 20px 0 0;z-index:3;gap:0}
+.lsdock button{font-size:14px;gap:6px;min-height:46px;background:none;color:var(--wine);border:0;padding:8px 0}
+.lsdock i{width:7px;height:7px;border-radius:50%;background:#dc3655}
+.lsback{background:#28161f70;backdrop-filter:blur(8px);position:fixed;inset:0;z-index:5;display:grid;align-items:center;justify-items:center;padding:16px}
+.lsdialog{border-radius:22px;background:#fffefa;color:#452e35;padding:0 21px 24px;width:min(520px,100%);max-height:88dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 14px 50px #310e2822}
+.lshead{position:sticky;top:0;padding:16px 0 10px;background:#fffefa;justify-content:space-between;font-size:20px;color:var(--wine)}
+.lsdialog p,.lsdialog input,.lsdialog .lsquote,.lsdialog .lsrecord{margin:10px 0 18px}
+.lsprofile{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lsprofile .lsface{width:27%;height:fit-content;border-radius:13px}
+.lsprofile small{margin:4px 0}
+.lsmood{font-size:13px;color:var(--wine)}
+.lschat{max-height:34dvh;overflow:auto}
+.lschat div{margin:7px 0}
+.lsform{margin-top:9px}
+.lsform input{margin:0}
+.lsform button{width:50px}
+@media(max-width:740px){
+.lsland{background-position:77% center}
+.lsland:before{background:linear-gradient(0deg,#220e22ed 0%,#28142895 39%,#170c2022 78%,#1e113d55)}
+.lslanding{padding:6px 5vw 18px;gap:14px}
+.lstabs button{font-size:13px;padding:7px clamp(9px,3vw,16px)}
+.lshero{margin:auto 0 0;width:100%;padding-top:clamp(90px,21svh,320px)}
+.lshero p{margin:14px 0 20px;line-height:1.6;font-size:15px}
+.ls h1{font-size:12.6vw;margin:9px 0 5px}
+.lssub{font-size:20px}
+.lsactions{width:100%;gap:9px}
+.lsfoot{width:100%;text-align:center;font-size:12px}
+.lslabel{font-size:10px}
+.lspaper{padding:18px 16px 26px;gap:14px}
+.lsgrid{gap:6px}
+.lsgrid span{font-size:11px}
+.lsgrid button{font-size:14px}
+.lsbody{font-size:17px;line-height:1.85}
+.lsbanner{padding:18px}
+.lsbanner small{font-size:12px}
+.lsroom .lsbar{gap:6px}
+.lsroom .lsbrand{font-size:16px;gap:4px}
+.lsstatus{font-size:12px}
+.front .stories{gap:1px}
+.front .stories button{padding-inline:clamp(6px,2.6vw,14px);font-size:13px}
+}
+@media(max-width:365px){.lsgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.lsme{gap:4px;font-size:13px}.lsstatus{font-size:11px}.lsroom .lsbrand{font-size:14px}.lsroom .lsbar{padding:9px}}
+@media(max-height:720px){.lshero{padding-top:50px}}
+@media(max-width:620px) and (orientation:portrait){
+.lsland{background-color:#391f34;background-size:auto 75%;background-position:81% top}
+.lsland:before{background:linear-gradient(0deg,#321e34 0%,#391f34 25%,#271329a8 45%,transparent 68%,#1c102750)}
+.lshero{padding-top:clamp(118px,28svh,360px)}
+.lslanding{gap:11px}
+}

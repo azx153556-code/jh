@@ -1,0 +1,2 @@
+// Exact lettering assets for the fictional hospital; current photos and coordinates preserved.
+export const BRANDED_PHOTOS = new Set(["1a","1b","2b","3a","3b","4b","5a","5b","6a","6b","7a","7b","8a","8b","prop-admission","prop-calendar","prop-cardholder","prop-casefolder","prop-closure","prop-correction","prop-currentdisplay","prop-currentroster","prop-finalreport","prop-historical","prop-incident","prop-legend","prop-memo","prop-newhandover","prop-patientbed","prop-receipt","prop-staffing","prop-statusboard","prop-terminal","prop-transfer","prop-wallpanel"])

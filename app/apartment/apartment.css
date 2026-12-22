@@ -1,0 +1,25 @@
+/* The original DHC .front/.play/.game/.doc layout is reused.
+   No sidebars or photo grids, including desktop and television. */
+.apt.front:before{background-image:url('/apartment/photos/cover.webp');background-position:center}
+.apt .landing h1{font-size:clamp(60px,10vw,110px)}
+.apt .brand span{letter-spacing:0}
+.apt .photo{background-position:center}
+.apt .apt-intro{color:#d7d3c9}
+.apt .doc td{font-size:17px;line-height:1.55;padding:9px 5px;overflow-wrap:anywhere}
+.apt .doc tr:first-child{opacity:1}
+.apt .doc .apt-doc-note{font-family:inherit;color:inherit;font-size:16px;line-height:1.7;margin:12px 0 0}
+.apt .apt-shared{display:flex;gap:6px;align-items:center;margin:10px 0 16px;color:#abd8b8}
+.apt .apt-peer-wait{display:block;margin:14px 0;color:#c3c1b8}
+.apt .apt-options{grid-template-columns:1fr;margin-top:10px}
+.apt .apt-options button{justify-content:flex-start;text-align:left;padding:14px 16px;min-height:48px;font-size:16px}
+.apt .apt-options button.selected{background:#462522;border-color:#c77565;color:#ffd8cd}
+.apt .apt-options button b{margin-right:9px}
+.apt .apt-reveal{margin:22px 0}
+.apt .apt-reveal p{margin:7px 0}
+.apt .apt-lobby{margin:22px 0}
+.apt .apt-lobby .code{font:600 28px/1.75 monospace;letter-spacing:.12em}
+.apt .sheet button.selected{background:#462522}
+.apt .sheet .close{width:42px}
+@media(max-width:640px){.apt.front:before{background-size:auto 73%;background-position:center top}.apt .landing h1{font-size:clamp(47px,14vw,76px)}.apt .doc td{font-size:16px;padding:7px 3px}.apt .brand span{font-size:12px}.apt .apt-doc-note{font-size:16px}}
+/* Keep text immediately readable, including while changing viewpoints. */
+.apt article { animation:none }
